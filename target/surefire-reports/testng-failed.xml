@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" parallel="tests" name="Error Test(failed)" verbose="0">
+    <classes>
+      <class name="Vineeth.ErrorValidation">
+        <methods>
+          <include name="submitOrderVal"/>
+          <include name="launchApplication"/>
+          <include name="Logout"/>
+        </methods>
+      </class> <!-- Vineeth.ErrorValidation -->
+    </classes>
+  </test> <!-- Error Test(failed) -->
+  <test thread-count="5" parallel="tests" name="Main Test(failed)" verbose="0">
+    <classes>
+      <class name="Vineeth.MainTest">
+        <methods>
+          <include name="launchApplication"/>
+          <include name="submitOrder" invocation-numbers="0 1"/>
+          <include name="Logout"/>
+        </methods>
+      </class> <!-- Vineeth.MainTest -->
+    </classes>
+  </test> <!-- Main Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
